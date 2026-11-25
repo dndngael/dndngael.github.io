@@ -18,7 +18,7 @@ last_updated: Session 028
 
 # Gladys
 
-> [!infobox]+ Gladys
+> [!NOTE] <!--easygit-callout:original=infobox,collapse=+--> Gladys
 > | | |
 > | --- | --- |
 > | **Ancestry** | Human |

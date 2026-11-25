@@ -17,7 +17,7 @@ last_updated: Session 028
 
 # Nedry
 
-> [!infobox]+ Nedry
+> [!NOTE] <!--easygit-callout:original=infobox,collapse=+--> Nedry
 > | | |
 > | --- | --- |
 > | **Ancestry** | Gnome |

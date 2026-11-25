@@ -17,7 +17,7 @@ last_updated: Session 028
 
 # Sev's Office
 
-> [!infobox]+ Sev's Office
+> [!NOTE] <!--easygit-callout:original=infobox,collapse=+--> Sev's Office
 > | | |
 > | --- | --- |
 > | **Type** | Second-floor rented office |

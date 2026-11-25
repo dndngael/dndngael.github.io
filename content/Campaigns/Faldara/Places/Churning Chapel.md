@@ -17,7 +17,7 @@ last_updated: Session 028
 
 # Churning Chapel
 
-> [!infobox]+ Churning Chapel
+> [!NOTE] <!--easygit-callout:original=infobox,collapse=+--> Churning Chapel
 > | | |
 > | --- | --- |
 > | **Type** | Reported seaside chapel of Eravona |

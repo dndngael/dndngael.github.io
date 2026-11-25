@@ -16,7 +16,7 @@ last_updated: Session 028
 
 # Captain Exx
 
-> [!infobox]+ Captain Exx
+> [!NOTE] <!--easygit-callout:original=infobox,collapse=+--> Captain Exx
 > | | |
 > | --- | --- |
 > | **Role** | Captain of the city watch |

@@ -16,7 +16,7 @@ last_updated: Session 028
 
 # Elanora
 
-> [!infobox]+ Elanora
+> [!NOTE] <!--easygit-callout:original=infobox,collapse=+--> Elanora
 > | | |
 > | --- | --- |
 > | **Role** | Tidal Spire attendant |

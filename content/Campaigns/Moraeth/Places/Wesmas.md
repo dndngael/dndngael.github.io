@@ -15,7 +15,7 @@ last_updated: Session 001
 
 # Wesmas
 
-> [!infobox]+ Wesmas
+> [!NOTE] <!--easygit-callout:original=infobox,collapse=+--> Wesmas
 > ![](../../../Assets/wesmas.png)
 > 
 > | | |
