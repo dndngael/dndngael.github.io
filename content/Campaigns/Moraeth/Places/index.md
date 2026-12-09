@@ -11,6 +11,8 @@ tags:
 
 # Places
 
-- [[Campaigns/Moraeth/Places/Wesmas|Wesmas]]: An empty village the party explored in Session 001.
+- [[Campaigns/Moraeth/Places/Wesmas|Wesmas]]: An evacuated village where the party first awakened.
+
+- [[Campaigns/Moraeth/Places/Arewend|Arewend]]: Refugee destination, mentioned but not yet visited.
 
 Return to [[Campaigns/Moraeth/index|Moraeth]].

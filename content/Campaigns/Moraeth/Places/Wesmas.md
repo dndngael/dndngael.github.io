@@ -7,10 +7,10 @@ dg-publish: true
 publish: true
 tags:
   - "#Location"
-status: apparently abandoned
+status: evacuated
 location_type: village
 first_seen: Session 001
-last_updated: Session 001
+last_updated: Session 002
 ---
 
 # Wesmas
@@ -21,7 +21,7 @@ last_updated: Session 001
 > | | |
 > | --- | --- |
 > | **Type** | Village |
-> | **Status** | Apparently abandoned |
+> | **Status** | Evacuated |
 > | **Nearby feature** | Graveyard and dead willow |
 > | **First visited** | [[Campaigns/Moraeth/Sessions/Session 001 - Beneath the Weeping Willow\|Session 001]] |
 
@@ -36,6 +36,7 @@ The nearby graveyard is arranged around an enormous **dead willow tree**. Unmark
 ## Important Areas
 
 - **Graveyard:** Where [[Campaigns/Moraeth/People/Hugh Mann|Hugh]] emerged, Fen's body was discovered, and the party fought [[Campaigns/Moraeth/People/Spirit of Wesmas|a spirit]].
+- **Medical tent:** Marked with the Order's mushroom-and-roots emblem. The party discovered five healer's kits here.
 - **Inn:** Dusty but serviceable shelter where the party found dried mushrooms and rested.
 - **Blacksmith's workshop:** Contained a half-finished longsword and a heavy crossbow.
 - **Market and homes:** Apparently deserted, with ordinary possessions and spoiled food left behind.
@@ -43,9 +44,9 @@ The nearby graveyard is arranged around an enormous **dead willow tree**. Unmark
 
 ## What the Party Knows
 
-Records found in Wesmas described a nonviolent protector spirit also called **Wesmas**. Its description resembled the spirit the party killed in the graveyard. The records did not explain the villagers' disappearance.
+Records found in Wesmas described a nonviolent protector spirit also called **Wesmas**. Its description resembled the spirit the party killed in the graveyard. The records did not explain the villagers' disappearance. Corren later explained that the Order had evacuated the village.
 
-The buildings had gathered dust, and the party found no obvious signs of a battle or physical struggle. It seems the residents left suddenly, but the manner and cause remain unknown.
+The buildings had gathered dust, and the party found no obvious signs of a battle or physical struggle. The residents were evacuated to [[Campaigns/Moraeth/Places/Arewend|Arewend]] by the [[Campaigns/Moraeth/Groups/The Living Order of Moraeth|Living Order of Moraeth]] after reports of unusual behavior by their protector. The underlying cause remains unknown.
 
 ## Session History
 
@@ -53,9 +54,13 @@ The buildings had gathered dust, and the party found no obvious signs of a battl
 
 The party awoke near the graveyard, fought the spirit, buried Fen, explored the empty settlement, and rested in the inn.
 
+### [[Campaigns/Moraeth/Sessions/Session 002 - A Matter of Trust|Session 002]]
+
+[[Campaigns/Moraeth/People/Vigil Corren|Vigil Corren]] returned to investigate the protector and search for anyone left behind. He explained the evacuation to Arewend, heard the party's account of the confrontation, and offered to escort them there. No remaining refugees were found.
+
 ## Open Questions
 
-- Why did the residents leave, and where did they go?
+- What caused the protector's unusual behavior before the evacuation?
 - Was the defeated spirit the same guardian described in the records?
 - What caused the spirit to warn that the newcomers did not belong?
 - Why did the dead willow shed a tear after Fen's burial?

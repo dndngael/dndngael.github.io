@@ -34,6 +34,10 @@ first_seen: Session 001
 
 Zard broke free of his pod after a spirit attacked an armored stranger, joined the party in exploring the graveyard, and searched Wesmas for evidence of what had happened to the residents. He was cautious about unfamiliar food but eventually sampled the dried mushrooms at the inn.
 
+### [[Campaigns/Moraeth/Sessions/Session 002 - A Matter of Trust|Session 002]]
+
+Zard befriended [[Campaigns/Moraeth/People/Bramble|Bramble]] and, with Myrna's magical support, told [[Campaigns/Moraeth/People/Vigil Corren|Vigil Corren]] that the party killed the protector in self-defense. Corren believed him. Zard subsequently disclosed his and Myrna's return from death and suggested that their awakening might be connected to the phenomena the Order was investigating.
+
 ## Open Questions
 
 Who was the being Zard remembers meeting, and how did the party arrive here?

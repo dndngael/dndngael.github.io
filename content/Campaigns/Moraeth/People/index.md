@@ -22,4 +22,7 @@ tags:
 - [[Campaigns/Moraeth/People/Fen|Fen]], the fallen autognome
 - [[Campaigns/Moraeth/People/Spirit of Wesmas|Spirit of Wesmas]], encountered in the graveyard
 
+- [[Campaigns/Moraeth/People/Vigil Corren|Vigil Corren]], protector of the Living Order of Moraeth
+- [[Campaigns/Moraeth/People/Bramble|Bramble]], Corren's velk
+
 Return to [[Campaigns/Moraeth/index|Moraeth]].

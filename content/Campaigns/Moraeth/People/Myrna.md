@@ -34,6 +34,10 @@ first_seen: Session 001
 
 Myrna broke free of her pod during a fight with a graveyard spirit and helped the armored stranger by healing him. She later joined the burial and remembrance of [[Campaigns/Moraeth/People/Fen|Fen]], and the search through the empty village.
 
+### [[Campaigns/Moraeth/Sessions/Session 002 - A Matter of Trust|Session 002]]
+
+Myrna introduced herself to [[Campaigns/Moraeth/People/Vigil Corren|Vigil Corren]] as a healer and cleric of Lliira, whom he interpreted as the protector spirit of her home village. She cast Enhance Ability to support Zard during his confession about the spirit's death and offered to assist any remaining refugees.
+
 ## Open Questions
 
 How did she come to awaken in this unfamiliar world, and what will her faith mean here?

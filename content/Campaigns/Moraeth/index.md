@@ -22,6 +22,8 @@ Myrna, Zard, and Hugh awoke in a strange subterranean world of luminous plants, 
 - [[Campaigns/Moraeth/People/index|People]]
 - [[Campaigns/Moraeth/Places/index|Places]]
 - [[Campaigns/Moraeth/Threads/index|Open Threads]]
+- [[Campaigns/Moraeth/Groups/index|Groups]]
+- [[Campaigns/Moraeth/Lore/index|Lore]]
 
 ## The Party
 
