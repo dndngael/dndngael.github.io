@@ -17,6 +17,7 @@ tags:
 
 ## Stormwatch Harbor
 
+- [[Campaigns/Faldara/Sessions/Session 029 - A Trial by Fire|Session 29: A Trial by Fire]]
 - [[Campaigns/Faldara/Sessions/Session 028 - The Detective Agency and the Trial of Faith|Session 28: The Detective Agency and the Trial of Faith]]
 
 ## Road to Stormwatch Harbor

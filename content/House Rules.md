@@ -27,4 +27,10 @@ A potion can be used as either an **action** or a **bonus action**.
 - Lore Points reset every session.
 - The winner(s) of the recap quiz earns a lore point.
 
+### Strength-Based Intimidation
+
+In Faldara, Intimidation is a Strength-based skill rather than a Charisma-based skill.
+
+When making an Intimidation check, use the character's Strength modifier instead of their Charisma modifier. Proficiency and expertise apply normally.
+
 Return to [[index|D&D Campaign Notes]].
