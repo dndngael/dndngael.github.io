@@ -20,7 +20,7 @@ occupation:
 affiliations:
   - "[[Campaigns/Faldara/Groups/Dawn's Bane|Dawn's Bane]]"
 first_seen: Session 002
-last_updated: Session 027
+last_updated: Session 029
 ---
 
 # Fineks
@@ -88,3 +88,9 @@ Fineks continues toward Apeiron with the party. Her suppressed soul song was not
 While eating a perch bought from Fisherman Mac, Fineks found a [[Campaigns/Faldara/Items/Eye-Bearing Sapphire|clear blue sapphire]] that appeared to contain a moving eye-like image. She recognized the sign as associated with invitations attributed to Eravona, but the stone's true origin and magical properties remain unknown. Fineks quietly pocketed it without telling her companions in character.
 
 She was mostly asleep during the late-night recovery of a farmer's stolen livestock. Her suppressed soul song was not cured during this session.
+
+## Session 29: A Trial by Fire
+
+Fineks fought alongside You Guys in the Triumph of Saint Ludavica and was knocked unconscious. While she was unconscious, [[Campaigns/Faldara/People/Lheani|Lheani]] confessed his love for her to Kordrokah. The players know about this exchange, but Fineks did not hear it and remains unaware in character. Her feelings toward Lheani have not been established.
+
+After the trial, Elanora healed the party and Fineks introduced Torĉ to Cardinal Pedro. She remains with You Guys on the journey to Apeiron, and her suppressed soul song remains unresolved.

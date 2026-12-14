@@ -12,7 +12,7 @@ status: active
 location_type: Rented office
 parent_location: "[[Campaigns/Faldara/Places/Stormwatch Harbor|Stormwatch Harbor]]"
 first_seen: Session 028
-last_updated: Session 028
+last_updated: Session 029
 ---
 
 # Sev's Office
@@ -43,3 +43,7 @@ Gladys gave the group **three keys**. The current rental is paid through **Vuana
 - Will any of Sev's former visitors return?
 - Will the group pay for another month of office access?
 - Where will the case-file leads take the newly named agency?
+
+## Session 29: A Trial by Fire
+
+After the trial and their meeting with Cardinal Pedro, the party returned after nightfall on Vuana 26. Their detective agency sign was still present, but the office door was open and the interior had been rifled through. 27, who had stayed behind, was absent. His whereabouts, the identity of whoever disturbed the office, and whether anything was taken remain unknown. See [[Campaigns/Faldara/Threads/Find 27|Find 27]].

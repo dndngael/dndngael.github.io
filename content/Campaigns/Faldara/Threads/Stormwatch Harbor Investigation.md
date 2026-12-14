@@ -12,12 +12,12 @@ tags:
   - "#Quest"
 status: open
 first_seen: Session 024
-last_updated: Session 028
+last_updated: Session 029
 ---
 
 # Stormwatch Harbor Investigation
 
-The party's rescue of [[Campaigns/Faldara/People/Sev|Sev]] in Session 24 opened a possible investigation tied to [[Campaigns/Faldara/Places/Stormwatch Harbor|Stormwatch Harbor]]. The group has not yet decided how far to pursue it.
+The party's rescue of [[Campaigns/Faldara/People/Sev|Sev]] in Session 24 opened a possible investigation tied to [[Campaigns/Faldara/Places/Stormwatch Harbor|Stormwatch Harbor]]. The group recovered Sev's case file in Session 28 and accepted the church's missing-relic investigation in Session 29. The wider conspiracy remains unconfirmed.
 
 ## Evidence the Party Has Seen
 
@@ -55,7 +55,7 @@ On **Vuana 26**, the party entered Stormwatch Harbor, saw the sea apparently bur
 
 These are **Sev's accounts**. The employer, Ridge's death, the theft, and the threats have not been independently explained. The recovered files do not prove a relationship to the Faceless.
 
-The party dispersed a hostile dispute between Eravona and Solano adherents. [[Campaigns/Faldara/People/Captain Exx|Captain Exx]] expressed concern about rising violence. At the Tidal Spire, the group reached the **Triumph of Saint Ludavica**, but has neither attempted it nor met Cardinal Pedro.
+The party dispersed a hostile dispute between Eravona and Solano adherents. [[Campaigns/Faldara/People/Captain Exx|Captain Exx]] expressed concern about rising violence. At the Tidal Spire, the group reached the **Triumph of Saint Ludavica**, which they completed in Session 29 before meeting Cardinal Pedro.
 
 ## Possible Next Steps
 
@@ -72,3 +72,11 @@ The party dispersed a hostile dispute between Eravona and Solano adherents. [[Ca
 - Is the gray-coated woman connected to the attackers?
 - How much of Sev's account will hold up once the party reaches the harbor?
 - What, if anything, explains Happy's apparent familiarity with the harbor and its circled building?
+
+## New Evidence (Session 29)
+
+[[Campaigns/Faldara/People/Cardinal Pedro|Cardinal Pedro]] confirmed that Sev was hired by the church to investigate a missing relic of Solano. He named [[Campaigns/Faldara/People/Dead-Eye Davis|Dead-Eye Davis]] as a suspect, said Sev found him hanging, and identified an underground casino near the docks as the remaining lead. The prior case file names Errin Ridge and the Perch; whether these refer to the same person and venue remains unconfirmed.
+
+Pedro described [[Campaigns/Faldara/Lore/The Faceless|The Faceless]] as folklore, not verified fact. The existence of a group adopting that name remains possible. He could not identify Sev's tall grey-coated client. He doubts [[Campaigns/Faldara/People/Captain Avery|Captain Avery]] orchestrated the theft, but suggested she may know more about the casino. The party has taken the relic case, with potential access to the [[Campaigns/Faldara/Items/Solar Skimmer|Solar Skimmer]] and a conditional payment of 300 gp. See [[Campaigns/Faldara/Threads/Recover Solano's Missing Relic|Recover Solano's Missing Relic]] for the actionable subcase.
+
+On returning to the office, the party discovered 27 missing and their belongings disturbed. Whether this is connected to Sev's investigation remains unknown. See [[Campaigns/Faldara/Threads/Find 27|Find 27]].

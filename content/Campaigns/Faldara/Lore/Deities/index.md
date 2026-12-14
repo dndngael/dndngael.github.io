@@ -37,4 +37,8 @@ The peoples of Faldara worship a broad pantheon whose names shape holidays, temp
 - [[Campaigns/Faldara/Lore/Deities/Vual|Vual]] — masks and hidden truths.
 - [[Campaigns/Faldara/Lore/Deities/Zilera|Zilera]] — love and passion.
 
+## Saints
+
+- [[Campaigns/Faldara/Lore/Deities/Saint Ludavica|Saint Ludavica]] — remembered for her compassion toward Kordrokah's grief.
+
 Return to [[Campaigns/Faldara/Lore/index|Faldara Lore]].

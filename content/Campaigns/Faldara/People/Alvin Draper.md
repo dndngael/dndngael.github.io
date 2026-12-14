@@ -20,9 +20,9 @@ class: Bard
 subclass: College of Dance
 level: 5
 party: "[[Campaigns/Faldara/Groups/You Guys|You Guys]]"
-current_location: "[[Campaigns/Faldara/Places/Arbaroŝirm|Arbaroŝirm]]"
+current_location: "[[Campaigns/Faldara/Places/Stormwatch Harbor|Stormwatch Harbor]]"
 first_seen: Session 001
-last_updated: Session 023
+last_updated: Session 029
 ---
 
 # Alvin Draper
@@ -40,7 +40,7 @@ last_updated: Session 023
 > | **Occupation** | Dancer |
 > | **Alias** | The Twinkler |
 > | **Party** | [[Campaigns/Faldara/Groups/You Guys\|You Guys]] |
-> | **Current location** | [[Campaigns/Faldara/Places/Arbaroŝirm\|Arbaroŝirm]] |
+> | **Current location** | [[Campaigns/Faldara/Places/Stormwatch Harbor\|Stormwatch Harbor]] |
 > | **Status** | Active |
 > | **First seen** | Session 001 |
 
@@ -61,3 +61,7 @@ Inside [[Campaigns/Faldara/Places/Tur'Farinil|Tur'Farinil]], Alvin proved unusua
 Alvin currently carries the original [[Campaigns/Faldara/Items/Mask Piece|Lazuli Grotto mask fragment]], which cannot remain attuned to a single wearer indefinitely. Its known rules limit attunement to two consecutive days, followed by a two-day period when the same person cannot attune again. Farinia confirmed the fragment was a piece of the ancient Velmian, the Apotheon.
 
 Like each other member of You Guys, Alvin received **100 gp** from Grand Duke Seren.
+
+## Session 29: A Trial by Fire
+
+Alvin helped the party calm Kordrokah and negotiated a conditional **300 gp** payment for completing the church's relic investigation. He received a red **Pearl of Fireball**, identified by Elanora as a single-use magical pearl consumed when used. He also accepted one gold piece from Lheani during Lheani's attempt to keep his confession from Fineks.

@@ -48,6 +48,11 @@ tags:
 - [[Campaigns/Faldara/People/Captain Exx|Captain Exx]]
 - [[Campaigns/Faldara/People/Elanora|Elanora]]
 
+- [[Campaigns/Faldara/People/Kordrokah|Kordrokah]]
+- [[Campaigns/Faldara/People/Cardinal Pedro|Cardinal Pedro]]
+- [[Campaigns/Faldara/People/Captain Avery|Captain Avery]]
+- [[Campaigns/Faldara/People/Dead-Eye Davis|Dead-Eye Davis]]
+
 ## Earlier Connections
 
 - [[Campaigns/Faldara/People/Umbral Kaz|Umbral Kaz]]

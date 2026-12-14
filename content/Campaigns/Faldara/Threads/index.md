@@ -13,8 +13,12 @@ tags:
 
 ## Active
 
-### Road to Stormwatch Harbor
+### Stormwatch Harbor
+- [[Campaigns/Faldara/Threads/Find 27|Find 27]]
+- [[Campaigns/Faldara/Threads/Recover Solano's Missing Relic|Recover Solano's Missing Relic]]
 - [[Campaigns/Faldara/Threads/Stormwatch Harbor Investigation|Stormwatch Harbor Investigation]]
+
+### Road to Stormwatch Harbor
 - [[Campaigns/Faldara/Threads/Find the Circled Building|Find the Circled Building]]
 - [[Campaigns/Faldara/Threads/The Keeper's Moths|The Keeper's Moths]]
 - [[Campaigns/Faldara/Threads/Roadside Ambush|Roadside Ambush]]

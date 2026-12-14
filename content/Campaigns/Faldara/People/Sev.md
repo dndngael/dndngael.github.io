@@ -14,7 +14,7 @@ status: alive
 occupation:
   - Private investigator (self-described)
 first_seen: Session 024
-last_updated: Session 024
+last_updated: Session 029
 ---
 
 # Sev
@@ -40,7 +40,7 @@ Sev claimed to be a private investigator who had worked in Stormwatch Harbor. He
 
 He spoke of something called **the Faceless**, a symbol resembling a hooded or masked figure with a void-like face, and strange sayings about seeing without eyes, speaking without mouths, and why people wear masks. He also described the harbor's supposedly burning waters, inaccessible dry docks, and religious tensions.
 
-**Those descriptions are Sev's testimony.** The party has yet to verify his interpretation, his employer's identity, or the reported state of the harbor.
+**Those descriptions are Sev's testimony.** His interpretation and employer's identity remain unverified. The party later witnessed the apparently burning sea and religious hostility in Session 28.
 
 ## Assistance and Leads
 
@@ -56,3 +56,9 @@ See [[Campaigns/Faldara/Threads/Stormwatch Harbor Investigation|Stormwatch Harbo
 - Who sent the spellcasters?
 - What evidence, if any, supports Sev's warnings about the Faceless?
 - Can the party trust his account?
+
+## Session 29: A Trial by Fire
+
+[[Campaigns/Faldara/People/Cardinal Pedro|Cardinal Pedro]] confirmed that the church hired Sev to investigate a missing relic of Solano. Pedro named [[Campaigns/Faldara/People/Dead-Eye Davis|Dead-Eye Davis]] as a suspect whom Sev reportedly found hanging, and said a possible sale at an underground casino near the docks was the investigation's remaining lead. He also confirmed Sev had another client, a tall woman in a grey coat, whose identity remains unknown despite his inquiries.
+
+The prior case file names Errin Ridge and the Perch. Whether those names correspond to Davis and the casino Pedro described remains unclear. The party has accepted the church's case, and Sev's own whereabouts remain unknown. See [[Campaigns/Faldara/Threads/Stormwatch Harbor Investigation|Stormwatch Harbor Investigation]].

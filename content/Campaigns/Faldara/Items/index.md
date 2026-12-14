@@ -19,4 +19,7 @@ tags:
 - [[Campaigns/Faldara/Items/Eye-Bearing Sapphire|Eye-Bearing Sapphire]]
 - [[Campaigns/Faldara/Items/Medallion of Solano|Medallion of Solano]]
 
+- [[Campaigns/Faldara/Items/Solar Skimmer|Solar Skimmer]]
+- [[Campaigns/Faldara/Items/Solano's Missing Relic|Solano's Missing Relic]]
+
 Return to [[Campaigns/Faldara/index|Faldara]].

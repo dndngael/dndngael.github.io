@@ -28,6 +28,11 @@ tags:
 - [[Campaigns/Faldara/Lore/Soul Songs|Soul Songs]]
 - [[Campaigns/Faldara/Lore/Faldara's Twin Moons|Faldara's Twin Moons]]
 
+## Stormwatch Harbor Stories
+
+- [[Campaigns/Faldara/Lore/The Faceless|The Faceless]]
+- [[Campaigns/Faldara/Lore/Deities/Saint Ludavica|Saint Ludavica]]
+
 ## Deities
 
 - [[Campaigns/Faldara/Lore/Deities/index|Deities of Faldara]]

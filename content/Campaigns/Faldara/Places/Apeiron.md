@@ -12,7 +12,7 @@ tags:
 status: threatened
 location_type: Island
 first_seen: Session 012
-last_updated: Session 024
+last_updated: Session 029
 ---
 
 # Apeiron
@@ -35,7 +35,7 @@ In Session 23, [[Campaigns/Faldara/People/Nephil Salŝius|Nephil]] found a passa
 
 ## Planned Journey
 
-The party departed Arbaroŝirm in Session 24, heading south toward [[Campaigns/Faldara/Places/Stormwatch Harbor|Stormwatch Harbor]] to seek passage by ship to Apeiron. Sailors have reported strange storms and flames on the water in that direction, but the party has not witnessed these phenomena.
+The party departed Arbaroŝirm in Session 24, heading south toward [[Campaigns/Faldara/Places/Stormwatch Harbor|Stormwatch Harbor]] to seek passage by ship to Apeiron. Sailors have reported strange storms and flames on the water in that direction, and the party witnessed the apparently burning sea in Session 28.
 
 ## Open Questions
 
@@ -48,3 +48,7 @@ The party departed Arbaroŝirm in Session 24, heading south toward [[Campaigns/F
 ## Session 24: Accounts of Eight
 
 Before departing Arbaroŝirm, 27 described the current leader of Apeiron as **Eight** and spoke of the island's numerical identity traditions. Fineks questioned whether her own number could be infinity rather than zero. This exchange establishes what was discussed, not Fineks's prophetic identity or the full workings of Apeiron's society. The party is still traveling and has not reached the island.
+
+## Session 29: A Trial by Fire
+
+The party remains in Stormwatch Harbor and has not reached Apeiron. [[Campaigns/Faldara/People/Cardinal Pedro|Cardinal Pedro]] offered possible access to the church's [[Campaigns/Faldara/Items/Solar Skimmer|Solar Skimmer]] if they recover [[Campaigns/Faldara/Items/Solano's Missing Relic|the stolen relic]]. The vessel may allow them to cross the burning sea, although they have not acquired or boarded it. 27 is now missing after the party returned to its office, leaving the immediate journey on hold.

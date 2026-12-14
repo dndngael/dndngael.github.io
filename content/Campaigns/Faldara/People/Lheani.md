@@ -17,9 +17,9 @@ ancestry: Tortle
 age: Young Adult
 class: Barbarian
 party: "[[Campaigns/Faldara/Groups/You Guys|You Guys]]"
-current_location: "On the road to Stormwatch Harbor"
+current_location: "[[Campaigns/Faldara/Places/Stormwatch Harbor|Stormwatch Harbor]]"
 first_seen: Session 016
-last_updated: Session 027
+last_updated: Session 029
 ---
 
 # Lheani
@@ -34,7 +34,7 @@ last_updated: Session 027
 > | **Class** | Barbarian |
 > | **Occupation** | Adventurer |
 > | **Party** | [[Campaigns/Faldara/Groups/You Guys\|You Guys]] |
-> | **Current location** | Road to Stormwatch Harbor |
+> | **Current location** | [[Campaigns/Faldara/Places/Stormwatch Harbor\|Stormwatch Harbor]] |
 > | **Status** | Active |
 > | **First seen** | Session 016 |
 
@@ -54,7 +54,7 @@ When [[Campaigns/Faldara/People/Velmian|Velmian]] remembered that Farinia used t
 
 ## Current Status
 
-Lheani helped resolve the rift crisis and returned to Arbaroŝirm before setting out with the party toward Stormwatch Harbor.
+Lheani helped resolve the rift crisis and traveled with the party to Stormwatch Harbor. He is now at the detective agency after completing the Tidal Spire trial.
 
 ## Session 23: Home, Faith, and Doubt
 
@@ -75,3 +75,11 @@ That night, he fought six dire wolves with his greataxe and ancestral defenders.
 Lheani calmed a wounded wolf while [[Campaigns/Faldara/People/Lucille|Lucille]], a traveling devotee of Solano, treated it. When she heard that he came from **New-Doleh**, she suggested **Cardinal Pedro**, a Solano leader reportedly from the same place, might recognize the painting on Lheani's shell. Lucille did not recognize it herself.
 
 She gave him a sun-emblem [[Campaigns/Faldara/Items/Medallion of Solano|Medallion of Solano]], described as permission to attempt a trial at the [[Campaigns/Faldara/Places/Tidal Spire|Tidal Spire]] before seeking a meeting with Pedro. The trial and meeting have not happened. Later in the session, Lheani healed a farmer and carried the sleepy Fineks while the party recovered six cows and five goats for the farmer.
+
+## Session 29: A Trial by Fire
+
+Lheani noticed Lydia's name on [[Campaigns/Faldara/People/Kordrokah|Kordrokah]]'s ring, restrained the flaming statue, and released his grip when the party's empathy began to calm him. While [[Campaigns/Faldara/People/Fineks|Fineks]] lay unconscious, Lheani pointed toward her and confessed, "I'm in love with her." Kordrokah warned him not to let her out of his sight, because the world could take away those he loved.
+
+Lheani later asked Elanora, Alvin, and Torĉ to keep his confession from Fineks, and gave Alvin one gold piece. This is player knowledge; Fineks did not hear the confession and remains unaware of it in character. Her feelings are not established.
+
+Lheani also bonded with [[Campaigns/Faldara/People/Cardinal Pedro|Cardinal Pedro]] over their shared New-Doleh homeland. When the party returned to the office, he entered first and discovered that 27 was missing.
